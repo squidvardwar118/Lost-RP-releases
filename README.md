@@ -1,6 +1,6 @@
 # Лаунчер LOST RP
 
-Скачать: [LOST-RP-Launcher-Setup.exe](https://github.com/squidvardwar118/Lost-RP-releases/releases/latest/download/LOST-RP-Launcher-Setup.exe)
+Скачать: пока нет в публичном доступе
 
 Лаунчер обновляется сам: при запуске проверяет новую версию и ставит её.
 
